@@ -1,5 +1,17 @@
 # @effect/ui-native
 
+## 4.2.1
+
+### Patch Changes
+
+- [#11317](https://github.com/Effect-TS/effect/pull/11317) [`ee66e45`](https://github.com/Effect-TS/effect/commit/ee66e457b5ebd26f81204372125a57253dbb91f4) - Add `EffectUI.register` and `Native.hostedView` to render app-defined UIKit, AppKit and SwiftUI views from JS with typed props and events, intrinsic sizing and React children, without writing Fabric code.
+
+- [#11313](https://github.com/Effect-TS/effect/pull/11313) [`d3c0183`](https://github.com/Effect-TS/effect/commit/d3c0183d47aa4dc9e87bd536dc105fcbec4ef184) - Add `EffectUIWindow` so macOS apps can configure glass or material backdrops, unified toolbars, and transparent React Native roots in Swift. Apps can also opt into blurring text fields on outside click or Escape.
+
+- [#11312](https://github.com/Effect-TS/effect/pull/11312) [`7cf7763`](https://github.com/Effect-TS/effect/commit/7cf7763a319770a575a568ba594c63d4fac6a957) - Restore gradients on React Native 0.83 and prevent sticky header props updates from triggering Debug assertions on macOS and iOS. Add typed scroll and macOS view props, document reserved event names, and warn in development when custom native events collide with host touch gestures.
+- Updated dependencies []:
+  - effect@4.2.1
+
 ## 4.2.0
 
 ### Patch Changes

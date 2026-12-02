@@ -1,5 +1,12 @@
 # @effect/opentelemetry
 
+## 4.2.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - effect@4.2.1
+
 ## 4.2.0
 
 ### Minor Changes

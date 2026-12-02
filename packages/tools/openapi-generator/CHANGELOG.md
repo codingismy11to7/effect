@@ -1,5 +1,13 @@
 # @effect/openapi-generator
 
+## 4.2.1
+
+### Patch Changes
+
+- Updated dependencies []:
+  - effect@4.2.1
+  - @effect/platform-node@4.2.1
+
 ## 4.2.0
 
 ### Patch Changes
